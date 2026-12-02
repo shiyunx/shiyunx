@@ -6,4 +6,4 @@
 </p>
 
 - studied engineering
-- learning data & technology
+- learning data & technologies
